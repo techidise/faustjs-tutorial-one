@@ -1,0 +1,11 @@
+var R=require("../chunks/ssr/[turbopack]_runtime.js")("server/pages/_app.js")
+R.c("server/chunks/ssr/node_modules_next_2145g886rhoor._.js")
+R.c("server/chunks/ssr/node_modules_@apollo_client_0tnvnfhd3dnh4._.js")
+R.c("server/chunks/ssr/node_modules_graphql_1kx68mxvg4-zo._.js")
+R.c("server/chunks/ssr/node_modules_@faustwp_core_dist_mjs_1-93bad9148is._.js")
+R.c("server/chunks/ssr/node_modules_tr46_08lm_q6lalpq9._.js")
+R.c("server/chunks/ssr/node_modules_lodash_0mpqyv_oosjrj._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0gf2g0ppsanxi._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__08br-81ya109e._.js")
+R.m("[project]/src/pages/_app.js [ssr] (ecmascript)")
+module.exports=R.m("[project]/src/pages/_app.js [ssr] (ecmascript)").exports
